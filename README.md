@@ -81,3 +81,15 @@ Shoes by the door, finally out of sight—sneakers, flats and everyday pairs org
 <img width="1408" height="1760" alt="05-interior" src="https://github.com/user-attachments/assets/6587dcc6-8e8f-4eff-ba9c-6e8350297059" />
 <img width="1408" height="1760" alt="06-lifestyle" src="https://github.com/user-attachments/assets/1fbe9ffb-7b84-44ed-bf86-182112baac79" />
 <img width="1408" height="1760" alt="07-detail" src="https://github.com/user-attachments/assets/d9d77772-4814-4e9e-bcc5-f8c894a7707d" />
+
+## Portable Bluetooth Speaker Review | Compact Sound for Everyday Listening
+
+A compact speaker for home, desk, and outdoors. Before you buy, check battery life, charging, and water resistance.
+
+Follow Everyday Choice & More for more everyday finds. Discover. Compare. Shop Smart.
+
+- [Watch on YouTube](https://youtube.com/shorts/pXq6aNBnSjE)
+
+
+<a href="https://youtube.com/shorts/pXq6aNBnSjE"><img width="1080" height="1920" alt="thumbnail" src="https://github.com/user-attachments/assets/04fe905c-853d-4a69-a0f6-0dbe37a7b585" />
+</a>
